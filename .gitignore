@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+fredn_data/
+TJ-data/
+**/result/
+**/results/
+**/tables/
+**/ifs-cache/
+work/tj-opt/ifs-manifest.json
+*.npz
+*.csv
+*.pt
+*.pth
